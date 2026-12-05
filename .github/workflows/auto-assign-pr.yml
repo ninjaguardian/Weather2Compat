@@ -17,4 +17,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_URL: ${{ github.event.pull_request.html_url }}
-        run: gh pr edit "$PR_URL" --add-assignee "ninjaguardian"
+        run: |
+          echo "hi"
+          gh pr edit "$PR_URL" --add-assignee "ninjaguardian"
